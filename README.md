@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="./banner.webp" alt="banner">
+  <img src="./assets/banner.webp" alt="banner">
   <br>
   Active Protection System
   <br>
